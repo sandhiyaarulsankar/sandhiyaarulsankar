@@ -73,27 +73,29 @@ I am an enthusiastic CSBS student with a strong passion for programming and tech
     <th>Link</th>
   </tr>
 
-  <tr>
-    <td>
-      <b>MEDIFIND</b><br>
-      <i>Nearby Medicine Finder</i>
-    </td>
-    <td>
-      MediFind is a full-stack web application that reads prescription photos using Gemini OCR and helps users find nearby medical shops with available medicines, fresh stock, distance and directions.
-      <br><br>
-      • Built a full-stack medicine finder with Gemini Vision OCR, salt and strength matching (pg_trgm) and PostGIS distance search across Tamil Nadu locations.
-      <br>
-      • Added a 24-hour stock freshness rule, emergency 24x7 mode, Google Maps directions and Tamil/English support.
-      <br>
-      • Developed a shop owner dashboard with Supabase Auth, Row Level Security, CSV stock upload and an anonymous search demand report.
-    </td>
-    <td>
-      Next.js • TypeScript • Tailwind CSS • Supabase • PostgreSQL • PostGIS • pg_trgm • Gemini API
-    </td>
-    <td>
-      🔗 <a href="https://github.com/sandhiyaarulsankar" target="_blank">View →</a>
-    </td>
-  </tr>
+
+<tr>
+  <td>
+    <b>MEDIFIND</b><br>
+    <i>Nearby Medicine Finder</i>
+  </td>
+  <td>
+    MediFind is a full-stack web application that reads prescription photos using Gemini OCR and helps users find nearby medical shops with available medicines, fresh stock, distance and directions.
+    <br><br>
+    • Built a full-stack medicine finder with Gemini Vision OCR, salt and strength matching (pg_trgm) and PostGIS distance search across Tamil Nadu locations.
+    <br>
+    • Added a 24-hour stock freshness rule, emergency 24x7 mode, Google Maps directions and Tamil/English support.
+    <br>
+    • Developed a shop owner dashboard with Supabase Auth, Row Level Security, CSV stock upload and an anonymous search demand report.
+  </td>
+  <td>
+    Next.js • TypeScript • Tailwind CSS • Supabase • PostgreSQL • PostGIS • pg_trgm • Gemini API
+  </td>
+  <td>
+    🔗 <a href="https://github.com/sandhiyaarulsankar/MediFind" target="_blank">View →</a>
+  </td>
+</tr>
+
 
   <tr>
     <td>
