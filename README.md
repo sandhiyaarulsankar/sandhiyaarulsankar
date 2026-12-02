@@ -149,16 +149,17 @@ I am an enthusiastic CSBS student with a strong passion for programming and tech
 
 </table>
 
+
 ## DSA & Problem Solving Achievements
 
-### **1207+ Problems Solved Across Platforms**
+### **1,430+ Problems Solved Across Platforms**
 
-| Platform | Problems Solved | Max Rating |
-|----------|----------------|------------|
-| **LeetCode** | 16 | Knight Rank |
-| **CodeChef** | 864 | 981 |
-| **CodeForces** | 4 | - |
-| **Atcoder** | 8 | - |
+| Platform | Problems Solved | Global Rank | Contests | Max Streak | Highest Rating |
+|----------|----------------|-------------|----------|------------|----------------|
+| **LeetCode** | 301 | 740,036 | 15 | - | - |
+| **CodeChef** | 1,129 | 87,158 | 57 | 205 | 1203 |
+
+### **DSA Rating: 1537**
 
 ## GitHub Analytics
 
