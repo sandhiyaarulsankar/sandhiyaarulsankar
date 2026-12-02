@@ -59,7 +59,12 @@ I am an enthusiastic CSBS student with a strong passion for programming and tech
       <img src="https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
     </td>
   </tr>
+  <tr>
+  <td><b>Soft Skills</b></td>
+  <td>Communication • Problem Solving • Time Management • Decision Making</td>
+</tr>
 </table>
+
 
 <br>
 
