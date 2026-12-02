@@ -124,6 +124,29 @@ I am an enthusiastic CSBS student with a strong passion for programming and tech
       <b>UIP 2027</b>
     </td>
   </tr>
+  
+<tr>
+  <td>
+    <b>SMART RATION PRO</b><br>
+    <i>IoT and Web-Based Smart Ration Distribution System</i>
+  </td>
+  <td>
+    An IoT-based smart ration distribution system designed to improve transparency, accuracy and efficiency in the Public Distribution System (PDS).
+    <br><br>
+    • Designed and developed a full-stack IoT-based ration distribution system using React.js, Spring Boot, MySQL and ESP32 to improve public distribution efficiency.
+    <br>
+    • Implemented QR code authentication, JWT security and HX711 load cell-based weight measurement for secure verification and accurate ration quantity measurement.
+    <br>
+    • Developed real-time stock monitoring, 10-minute slot booking and transaction history features to improve distribution transparency and inventory management.
+  </td>
+  <td>
+    React.js • Spring Boot • Java • MySQL • ESP32 • IoT • QR Code • JWT • HX711
+  </td>
+  <td>
+    🔗 <a href="https://github.com/sandhiyaarulsankar/Smart_Ration_Pro" target="_blank">View →</a>
+  </td>
+</tr>
+
 </table>
 
 ## DSA & Problem Solving Achievements
